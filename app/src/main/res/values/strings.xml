@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Password Manager</string>
+    <string name="entry_summary_with_categories">%1$d entries across %2$d categories</string>
+    <string name="entry_summary_filtered">%1$d of %2$d entries across %3$d categories</string>
+    <string name="saved_secrets_summary">%1$d saved secrets</string>
+    <string name="category_count_summary">%1$d categories</string>
+    <string name="factory_reset_hint">Answer your recovery question, then type RESET to confirm.</string>
+    <string name="username_value">Username: %1$s</string>
+    <string name="category_value">Category: %1$s</string>
+    <string name="entry_recovery_question_value">Recovery question: %1$s</string>
+    <string name="entry_recovery_answer_value">Recovery answer: %1$s</string>
+    <string name="recovery_question_prompt">Answer this question to reset your PIN:\n%1$s</string>
+    <string name="default_empty_state">No password entries yet. Add a category and your first password entry to begin.</string>
+    <string name="search_empty_state">No results found for that title or category.</string>
+    <string name="reveal_password">Reveal</string>
+    <string name="hide_password">Hide</string>
+    <string name="password_hidden">Password hidden</string>
+    <string name="password_error">Unable to decrypt this password</string>
+    <string name="delete_message">This removes %1$s from your vault.</string>
+</resources>

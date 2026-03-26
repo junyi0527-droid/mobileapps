@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand">#3F51B5</color>
+    <color name="brand_dark">#303F9F</color>
+    <color name="screen_bg">#FFFFFFFF</color>
+    <color name="card_bg">#FFFFFFFF</color>
+    <color name="card_stroke">#D0D0D0</color>
+    <color name="category_panel_bg">#EEF5E3</color>
+    <color name="category_search_bg">#F8EAF2</color>
+    <color name="category_preview_bg">#F6E8F0</color>
+    <color name="category_badge_blue">#7C8DE5</color>
+    <color name="category_badge_teal">#55C6C1</color>
+    <color name="category_badge_coral">#F39C9C</color>
+    <color name="text_primary">#222222</color>
+    <color name="text_secondary">#666666</color>
+    <color name="danger">#B63A3A</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
